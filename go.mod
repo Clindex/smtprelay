@@ -3,7 +3,7 @@ module github.com/evidentiq/smtprelay/v2
 go 1.26.0
 
 require (
-	github.com/1password/onepassword-sdk-go v0.4.1
+	github.com/1password/onepassword-sdk-go v0.5.0
 	github.com/Masterminds/semver v1.5.0
 	github.com/google/uuid v1.6.0
 	github.com/grafana/pyroscope-go/godeltaprof v0.1.12
